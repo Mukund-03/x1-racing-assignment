@@ -1,4 +1,4 @@
-# X1 Racing Group – Assignment Submission
+# Assignment Submission
 
 ## 1. Supabase Project Details
 

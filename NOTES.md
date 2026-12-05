@@ -1,4 +1,4 @@
-# Implementation Notes – X1 Racing Group Assignment
+# Implementation Notes
 
 ## 1. Understanding the Problem and Initial Approach
 
